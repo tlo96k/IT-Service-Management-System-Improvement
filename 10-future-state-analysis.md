@@ -338,3 +338,11 @@ The organization could use the following measures to evaluate whether the improv
 - user adoption of the ITSM process
 
 These measures provide a basis for monitoring the effectiveness of the future-state process after implementation.
+
+---
+
+## Future-State Process Diagram
+
+The following diagram illustrates the proposed future-state IT service management workflow, including centralized request management, remote support, asset management, purchasing, SLA monitoring, reporting, and continuous improvement.
+
+![Future-State IT Service Management Process](10-future-state-process.png)
