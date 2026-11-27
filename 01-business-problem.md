@@ -2,7 +2,7 @@
 
 ## Background
 
-While working as an Infrastructure / Systems Analyst, I identified a need to improve the way the organization's IT department managed its support services, assets, purchasing processes, service-level agreements, and other IT operations.
+While working as an Infrastructure / Systems Analyst, I identified a need to improve the way the organization's IT department managed its support services, assets, purchasing processes, service-level agreements, and other IT operations..
 
 At the time, many IT processes were handled through a combination of phone calls, in-person requests, paper-based approvals, manual tracking, and separate processes. As the organization operated across multiple locations, including remote sites, these limitations made it difficult for the IT team to respond quickly, maintain visibility, and manage IT resources effectively.
 
